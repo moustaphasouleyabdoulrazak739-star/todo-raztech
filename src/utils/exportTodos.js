@@ -35,7 +35,7 @@ export function exportToPDF(todos) {
   const doc = new jsPDF()
 
   doc.setFontSize(16)
-  doc.text('Ma Todo List - Raz-Tech', 14, 15)
+  doc.text('Ma Todo List', 14, 15)
   doc.setFontSize(10)
   doc.text(`Exporté le ${new Date().toLocaleDateString('fr-FR')}`, 14, 22)
 
